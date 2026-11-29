@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:42:15.120704+09:00",
+  "updated_at": "2026-11-29T19:42:33.635179+09:00",
   "watched_places": [
     "1755679451",
     "2002099735",
@@ -220,7 +220,7 @@
         "2026-11-24T16:09:35.378484+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:19.168693+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:25.198729+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -461,7 +461,7 @@
         "2026-10-10T14:38:55.781014+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:21.930824+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:27.958066+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -808,7 +808,7 @@
         "2026-11-19T09:31:28.807264+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:20.363531+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:26.345328+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1027,7 +1027,7 @@
       "bookingOpenDatetime": null,
       "bookingOpenHistory": [],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:22.708516+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:28.544968+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1424,7 +1424,7 @@
         "2026-11-19T17:15:51.844150+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:21.139743+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:27.185697+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1484,7 +1484,7 @@
       "bookingOpenDatetime": null,
       "bookingOpenHistory": [],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:23.503812+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:29.333146+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1516,7 +1516,7 @@
         "2026-09-15T13:16:00.700133+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:24.096816+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:30.120706+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": false,
@@ -1576,7 +1576,7 @@
       "bookingOpenDatetime": null,
       "bookingOpenHistory": [],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:24.907287+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:30.888766+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1608,7 +1608,7 @@
         "2026-10-02T13:14:21.320942+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:25.699272+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:31.670503+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": false,
@@ -1794,7 +1794,7 @@
         "2026-11-24T15:24:39.831601+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:26.496424+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:32.259187+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": false,
@@ -1824,7 +1824,7 @@
       "bookingOpenDatetime": null,
       "bookingOpenHistory": [],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-11-29T19:12:27.273928+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-29T19:42:33.045963+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -3769,7 +3769,7 @@
     "manual-1672804-7977719"
   ],
   "discovery_stats": {
-    "checked_at": "2026-11-29T19:42:15.117775+09:00",
+    "checked_at": "2026-11-29T19:42:25.198485+09:00",
     "areas_total": 38,
     "areas_ok": 0,
     "areas_failed": 38,
