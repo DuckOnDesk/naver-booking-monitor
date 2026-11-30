@@ -128,7 +128,8 @@ def main():
     check("betty" in reason, reason)
     check("betty" in cb._monitor_bench, "betty 쉼")
 
-    ok = FakeBrowser("https://m.booking.naver.com/booking/12/bizes/1/items/2", "예약하기")
+    ok = FakeBrowser("https://m.booking.naver.com/booking/12/bizes/1/items/2",
+                    "예약하기 1매 예약 가능 날짜와 회차를 선택해 주세요.")
     cb._browser_get = lambda: ok
     for _ in range(4):
         cb._playwright_check("https://m.booking.naver.com/booking/12/bizes/1/items/2")

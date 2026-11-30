@@ -2597,6 +2597,38 @@ def naver_cookies() -> list:
     return picked[1] if picked else []
 
 
+# 열린 예약 페이지에만 뜨는 문구. 실측(2026-11-30): "날짜와 회차를 선택해 주세요",
+# "12. 1(화) 회차를 선택해 주세요", "1매 예약 가능". 닫힌 업체 페이지·/error/·로딩 중
+# 화면에는 없다.
+_OPEN_MARKERS = re.compile(r"(날짜|회차|시간|옵션|수량)[^.]{0,12}?선택해\s?주세요|\d+\s?매 예약 가능")
+# 열림 표시가 안 보일 때 load 뒤로 더 지켜보는 시간(초). 늦게 오는 리다이렉트도 잡는다.
+GATE_OPEN_WAIT_SEC = _env_num("GATE_OPEN_WAIT_SEC", 6)
+
+
+def _open_marker(visible_text: str) -> str:
+    m = _OPEN_MARKERS.search(visible_text)
+    return m.group(0) if m else ""
+
+
+def _closed_reason(page, final_url: str, visible_text: str, item_path: str | None) -> str:
+    """닫힘 표시가 있으면 사유, 없으면 빈 문자열."""
+    ended = f"{ENDED_MARK} " if _ENDED_RE.search(visible_text) else ""
+    for pat in _CLOSED_URL_PATTERNS:
+        if pat in final_url:
+            # type=... 을 사유에 함께 남긴다. 본문을 못 읽는 회차에도
+            # 로그만 보고 어떤 닫힘인지 구분할 수 있어야 한다
+            # (2026-09-18 쿠팡: type=InvalidBusiness → 4시간 뒤 정상 복구).
+            m = re.search(r"[?&](type=[A-Za-z]+)", final_url)
+            label = f"{pat} {m.group(1)}" if m else pat
+            return f"{ended}URL 리다이렉트: {label}{_page_note(page)}"
+    if item_path and item_path not in final_url:
+        return f"{ended}URL 리다이렉트: 상품 페이지({item_path}) 이탈{_page_note(page)}"
+    for pat in _CLOSED_TEXT_PATTERNS:
+        if pat in visible_text:
+            return f"{ended}페이지 텍스트: {pat}"
+    return ""
+
+
 def _playwright_check(url: str) -> tuple[bool | None, str]:
     """(is_closed, reason) 반환. URL/텍스트 기반으로 예약창 닫힘 감지.
 
@@ -2627,35 +2659,48 @@ def _playwright_check(url: str) -> tuple[bool | None, str]:
         page = context.new_page()
         page.goto(url, wait_until="load", timeout=15000)
         page.wait_for_timeout(2000)
-        final_url = page.url
-        visible_text = " ".join(page.inner_text("body").split())
-        # 접속 제한 페이지는 상품 페이지가 아니라서 아래 '상품 페이지 이탈'로 닫힘이
-        # 됐고, 닫힘은 30초마다 다시 보니 제한이 풀릴 틈이 없었다. 모름으로 돌린다.
-        if any(p in visible_text for p in _RATE_LIMIT_PAGE_TEXT):
-            _bench_monitor_account(acct)
-            return None, f"접속 제한 페이지(과다한 요청, 계정 {acct or '비로그인'})"
+        # '닫힘 표시가 없으면 열림'으로 보던 판정을 '열림 표시가 보여야 열림'으로 바꿨다.
+        # 페이지가 덜 떴거나 /error/ 리다이렉트가 늦게 오는 순간에 읽으면 닫힘 표시가
+        # 하나도 없어 열림이 됐다 — 2026-11-30 네스프레소: 10:41부터 InvalidBusiness로
+        # 닫혀 있다가 15:01 한 번만 '열림'(사유 없음)으로 읽혀 🎉가 나갔고, 15:05 재확인에서
+        # 다시 InvalidBusiness. 그래서 열림 표시(회차 선택 등)가 두 번 연속 보일 때까지
+        # 조금 더 지켜보고, 끝내 안 보이면 열림이 아니라 '모름'(직전 상태 유지)으로 둔다.
+        deadline = time.monotonic() + GATE_OPEN_WAIT_SEC
+        seen_open = 0
+        while True:
+            final_url = page.url
+            visible_text = " ".join(page.inner_text("body").split())
+            # 접속 제한 페이지는 상품 페이지가 아니라서 아래 '상품 페이지 이탈'로 닫힘이
+            # 됐고, 닫힘은 30초마다 다시 보니 제한이 풀릴 틈이 없었다. 모름으로 돌린다.
+            if any(p in visible_text for p in _RATE_LIMIT_PAGE_TEXT):
+                _bench_monitor_account(acct)
+                return None, f"접속 제한 페이지(과다한 요청, 계정 {acct or '비로그인'})"
+            if not acct and ("nid.naver.com" in final_url
+                             or any(p in visible_text for p in _LOGIN_PAGE_TEXT)):
+                # 로그인해야 열리는 팝업이다 — 닫힘이 아니다. 기억해 두고 이 팝업만
+                # 계정으로 본다 (워커는 모름이면 10초 뒤 다시 본다).
+                _clear_block(acct)
+                _mark_login_item(url)
+                return None, "비로그인 → 로그인 화면 (로그인 필요 팝업으로 기록)"
+            closed_reason = _closed_reason(page, final_url, visible_text, item_path)
+            if closed_reason:
+                _clear_block(acct)
+                return True, closed_reason
+            marker = _open_marker(visible_text)
+            seen_open = seen_open + 1 if marker else 0
+            if seen_open >= 2:
+                _clear_block(acct)
+                return False, f"열림 표시: {marker}"
+            if time.monotonic() >= deadline:
+                break
+            page.wait_for_timeout(500)
         _clear_block(acct)
-        if not acct and ("nid.naver.com" in final_url
-                         or any(p in visible_text for p in _LOGIN_PAGE_TEXT)):
-            # 로그인해야 열리는 팝업이다 — 닫힘이 아니다. 기억해 두고 이 팝업만
-            # 계정으로 본다 (워커는 모름이면 10초 뒤 다시 본다).
-            _mark_login_item(url)
-            return None, "비로그인 → 로그인 화면 (로그인 필요 팝업으로 기록)"
-        ended = f"{ENDED_MARK} " if _ENDED_RE.search(visible_text) else ""
-        for pat in _CLOSED_URL_PATTERNS:
-            if pat in final_url:
-                # type=... 을 사유에 함께 남긴다. 본문을 못 읽는 회차에도
-                # 로그만 보고 어떤 닫힘인지 구분할 수 있어야 한다
-                # (2026-09-18 쿠팡: type=InvalidBusiness → 4시간 뒤 정상 복구).
-                m = re.search(r"[?&](type=[A-Za-z]+)", final_url)
-                label = f"{pat} {m.group(1)}" if m else pat
-                return True, f"{ended}URL 리다이렉트: {label}{_page_note(page)}"
-        if item_path and item_path not in final_url:
-            return True, f"{ended}URL 리다이렉트: 상품 페이지({item_path}) 이탈{_page_note(page)}"
-        for pat in _CLOSED_TEXT_PATTERNS:
-            if pat in visible_text:
-                return True, f"{ended}페이지 텍스트: {pat}"
-        return False, ""
+        if seen_open:
+            return False, f"열림 표시: {marker}"
+        note = f'{_NOTE_SEP}"{visible_text[:80]}"' if visible_text else ""
+        print(f"  [예약창] 열림 표시도 닫힘 표시도 없음 → 판단 불가(직전 상태 유지){note}",
+              flush=True)
+        return None, f"열림 표시 없음 (로딩 중이거나 처음 보는 화면){note}"
     except Exception as exc:
         print(f"  [경고] playwright 확인 실패 → 판단 불가(직전 상태 유지): {exc}", flush=True)
         # 페이지 하나가 느린 것과 브라우저가 죽은 것은 다르다. 연결이 끊겼을 때만
