@@ -4118,8 +4118,22 @@
   "mx433m71:prewait": "2026-12-01T12:00:00+09:00",
   "mx433m71:auto_book_state": {
     "sig": "2026-12-18|prewait",
-    "attempts": 1,
-    "prewait": "2026-12-01T12:00:00+09:00",
-    "dispatched_at": "2026-12-01T11:52:31+09:00"
+    "attempts": 1
+  },
+  "mx433m71:auto_booked": {
+    "date": "2026-12-18",
+    "time": "종일",
+    "account": 1,
+    "at": "2026-12-01T12:00:16+09:00",
+    "confirm_no": null,
+    "evidence": "완료 URL /my/bookings/1422758616",
+    "all_done": true,
+    "accounts": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
   }
 }
