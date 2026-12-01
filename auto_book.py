@@ -1132,24 +1132,61 @@ def _blocked_slots(page, wanted_times: list) -> list:
     return hit
 
 
-def _ensure_quantity(page, count: int) -> None:
-    """인원/수량 스텝퍼가 있으면 count가 되도록 + 버튼 클릭 (기본값 유지가 안전하므로 best-effort)."""
+# 페이지 어디에 있든 수량 조절기(첫 번째)의 현재 값과 + 버튼. 티켓형 달력 등 비표준 화면은
+# .section_option이 없거나 구조가 달라서, 클래스 이름(대소문자 무시)으로 찾는다.
+# 네이버 CSS 모듈은 'Count__btn_plus__xxx'처럼 대문자라 예전 셀렉터 [class*=count]가 못 찾았다.
+_JS_ANY_COUNT = r"""(mark) => {
+    const cls = el => ((el && el.className && el.className.toString()) || '');
+    const isNum = el => /(^|\s)count__num/i.test(cls(el)) || /(^|\s)(quantity|stepper)[_-]*(num|value)/i.test(cls(el));
+    const isPlus = b => /btn_plus|(^|[\s_-])plus|increase|stepper[_-]*up/i.test(cls(b))
+        || /증가|추가|더하기|늘리기|plus/i.test(b.getAttribute('aria-label') || '')
+        || (b.textContent || '').trim() === '+';
+    const visible = el => !!el && el.getClientRects().length > 0;
+    const nums = Array.from(document.querySelectorAll('span, em, strong, div, input')).filter(e => isNum(e) && visible(e));
+    for (const num of nums) {
+        let box = num.parentElement, plus = null;
+        for (let i = 0; box && i < 4 && !plus; i++, box = box.parentElement)
+            plus = Array.from(box.querySelectorAll('button')).find(isPlus) || null;
+        if (!plus) continue;
+        document.querySelectorAll('[data-ab-plus]').forEach(e => e.removeAttribute('data-ab-plus'));
+        if (mark) plus.setAttribute('data-ab-plus', '1');
+        const raw = num.tagName === 'INPUT' ? num.value : num.textContent;
+        return {
+            value: parseInt((raw || '').replace(/[^\d]/g, ''), 10) || 0,
+            plusOff: plus.disabled || plus.getAttribute('aria-disabled') === 'true' || /disabled/i.test(cls(plus)),
+        };
+    }
+    return null;
+}"""
+
+
+def _ensure_quantity(page, count: int) -> str | None:
+    """인원/수량 조절기가 있으면 count가 되도록 + 버튼을 누른다.
+
+    반환: 로그용 설명 (조절기를 못 찾으면 None). 표준 화면 방식(.section_option)을 먼저
+    시도하고, 없으면 페이지 전체에서 수량 조절기를 찾는다.
+    """
     try:
-        area = page.locator('[class*=quantity], [class*=count], [class*=stepper], [class*=people]').first
-        if not area.count():
-            return
-        txt = area.inner_text(timeout=2000)
-        m = re.search(r"\d+", txt)
-        current = int(m.group(0)) if m else None
-        if current is None or current >= count:
-            return
-        plus = area.locator('button[class*=plus], button[class*=up], button:has-text("+")')
-        for _ in range(count - current):
-            if not _click_if_found(page, plus, 1500):
-                break
-            page.wait_for_timeout(300)
-    except Exception:
-        pass
+        if page.evaluate(_JS_STD_COUNT):
+            return _std_set_count(page, count)
+        st = page.evaluate(_JS_ANY_COUNT, True)
+        if not st:
+            return None
+        value = st.get("value") or 0
+        while value < count:
+            if st.get("plusOff"):
+                return f"수량 {value}매 (요청 {count}매, 더 늘릴 수 없음)"
+            before = value
+            page.locator("[data-ab-plus]").first.click(timeout=2000)
+            _poll_until(page, lambda: ((page.evaluate(_JS_ANY_COUNT, False) or {}).get("value") or 0) != before,
+                        1500, 80)
+            st = page.evaluate(_JS_ANY_COUNT, True) or {}
+            value = st.get("value") or 0
+            if value == before:
+                return f"수량 {value}매 (+ 클릭이 반영되지 않음, 요청 {count}매)"
+        return f"수량 {value}매"
+    except Exception as e:
+        return f"수량 설정 중 오류: {e}"
 
 
 def _check_agreements(page) -> None:
@@ -2022,7 +2059,8 @@ def try_book(url: str, datekey: str, wanted_times: list, count: int = 1,
                 _log(f"시간대 선택: {booked_time} ({time_mod.time() - t0:.1f}초)")
                 _shot(page, "03_time", shots)
 
-                _ensure_quantity(page, count)
+                qty = _ensure_quantity(page, count)
+                _log(qty or ("수량 조절기 없음 — 기본 수량으로 진행" if count > 1 else "수량 조절기 없음"))
                 _check_agreements(page)
 
                 url_before_next = page.url
@@ -2088,6 +2126,11 @@ def try_book(url: str, datekey: str, wanted_times: list, count: int = 1,
                 final_clicks = 0
                 while time_mod.time() < deadline:
                     step += 1
+                    if step == 1 and qty is None and count > 1:
+                        # 첫 화면에 수량 조절기가 없었다면 확인 화면에 있을 수 있다
+                        qty = _ensure_quantity(page, count)
+                        if qty:
+                            _log(f"확인 화면에서 {qty}")
                     _check_agreements(page)
                     if dry_run:
                         # 실제 예약이 누를 버튼과 똑같은 탐색으로 확인한다. 못 찾으면
