@@ -942,5 +942,79 @@
       "evidence": null,
       "message": "시간대 ['17:00'] 중 선택 가능한 것이 없음 (이미 선점됐을 수 있음)"
     }
+  },
+  "mx433m71": {
+    "name": "로터비의 행운 빌리지 - 2026 복권기금 팝업",
+    "last_run": {
+      "at": "2026-12-01T12:00:16+09:00",
+      "sig": "2026-12-18|prewait",
+      "date": "2026-12-18",
+      "times": [
+        "종일"
+      ],
+      "attempt": 1,
+      "lag_sec": null,
+      "elapsed": 15.6,
+      "account": 1,
+      "success": true,
+      "dry_run": false,
+      "unbookable": false,
+      "api_slots": null,
+      "evidence": "완료 URL /my/bookings/1422758616",
+      "message": "예약 완료 (2026-12-18 종일)"
+    },
+    "booked_accounts": {
+      "1": {
+        "date": "2026-12-18",
+        "time": "종일",
+        "at": "2026-12-01T12:00:16+09:00",
+        "confirm_no": null,
+        "evidence": "완료 URL /my/bookings/1422758616"
+      },
+      "2": {
+        "date": "2026-12-19",
+        "time": "종일",
+        "at": "2026-12-01T12:00:16+09:00",
+        "confirm_no": null,
+        "evidence": "완료 URL /my/bookings/1422758644"
+      },
+      "3": {
+        "date": "2026-12-18",
+        "time": "종일",
+        "at": "2026-12-01T12:00:16+09:00",
+        "confirm_no": null,
+        "evidence": "완료 URL /my/bookings/1422758631"
+      },
+      "4": {
+        "date": "2026-12-18",
+        "time": "종일",
+        "at": "2026-12-01T12:00:16+09:00",
+        "confirm_no": null,
+        "evidence": "완료 URL /my/bookings/1422758634"
+      },
+      "5": {
+        "date": "2026-12-19",
+        "time": "종일",
+        "at": "2026-12-01T12:00:16+09:00",
+        "confirm_no": null,
+        "evidence": "완료 URL /my/bookings/1422758638"
+      }
+    },
+    "booked": {
+      "date": "2026-12-18",
+      "time": "종일",
+      "account": 1,
+      "at": "2026-12-01T12:00:16+09:00",
+      "confirm_no": null,
+      "evidence": "완료 URL /my/bookings/1422758616",
+      "all_done": true,
+      "accounts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
   }
 }
