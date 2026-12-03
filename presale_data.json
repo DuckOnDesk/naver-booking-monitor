@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T00:28:26.049717+09:00",
+  "updated_at": "2026-12-04T00:33:56.462192+09:00",
   "watched_places": [
     "1299687821",
     "1755679451",
@@ -13,6 +13,7 @@
     "2042310769",
     "2058487424",
     "2066968426",
+    "2070687712",
     "2072243353",
     "2083668661",
     "3023119387",
@@ -64,7 +65,7 @@
       "bookingUrlCheckedAt": "2026-11-06T12:51:46.873641+09:00",
       "bookingItemCheckedAt": "2026-11-06T12:51:46.873641+09:00",
       "discoveredAt": "2026-11-04T16:41:11.227028+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-09T14:02:57.774565+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -96,7 +97,7 @@
       "bookingUrlCheckedAt": "2026-11-11T14:36:28.481409+09:00",
       "bookingItemCheckedAt": "2026-11-11T14:36:28.481409+09:00",
       "discoveredAt": "2026-11-10T18:35:04.106706+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-12T12:04:57.787072+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -128,7 +129,7 @@
       "bookingUrlCheckedAt": "2026-11-12T00:25:53.120806+09:00",
       "bookingItemCheckedAt": "2026-11-12T00:25:53.120806+09:00",
       "discoveredAt": "2026-11-12T00:25:53.120806+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-12T00:25:55.751785+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -162,7 +163,7 @@
       "bookingUrlCheckedAt": "2026-11-20T17:02:51.503046+09:00",
       "bookingItemCheckedAt": "2026-11-20T17:02:51.503046+09:00",
       "discoveredAt": "2026-11-20T16:35:42.896847+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-20T17:02:58.682559+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -194,7 +195,7 @@
       "bookingUrlCheckedAt": "2026-10-10T14:38:55.781014+09:00",
       "bookingItemCheckedAt": "2026-10-10T14:38:55.781014+09:00",
       "discoveredAt": "2026-10-09T10:19:23.002654+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-10-10T14:38:59.974453+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -226,7 +227,7 @@
       "bookingUrlCheckedAt": "2026-11-27T15:50:18.173138+09:00",
       "bookingItemCheckedAt": "2026-11-27T15:50:18.173138+09:00",
       "discoveredAt": "2026-11-27T13:51:27.614318+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-28T11:04:31.644755+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -256,7 +257,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-11T18:09:58.607831+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -289,7 +290,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-10-15T11:39:23.120687+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-10-15T11:44:58.606960+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -420,7 +421,7 @@
       "bookingUrlCheckedAt": "2026-10-23T14:34:21.670849+09:00",
       "bookingItemCheckedAt": "2026-10-23T14:34:21.670849+09:00",
       "discoveredAt": "2026-10-23T14:34:21.670849+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-10-23T14:34:25.966165+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -450,7 +451,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-24T09:22:35.567335+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -480,7 +481,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-17T17:20:13.684222+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -510,7 +511,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-12-01T00:37:25.555848+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -540,7 +541,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -570,7 +571,7 @@
       "bookingUrlCheckedAt": "2026-09-28T08:15:32.344730+09:00",
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-09-21T13:07:25.369854+09:00",
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -600,7 +601,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-20T17:46:42.805249+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -638,10 +639,42 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-09-10T06:56:29.259165+09:00",
       "bookingIsOpened": false,
       "bookingLinkNotified": false
+    },
+    {
+      "id": "2070687712",
+      "name": "아트스튜디오 플로 도자기 체험 팝업",
+      "hasBooking": true,
+      "bookingUrl": "https://m.booking.naver.com/booking/12/bizes/1749342/items/8104851",
+      "bookingBusinessId": "1749342",
+      "operationStart": "26.12.04.",
+      "operationEnd": "26.12.13.",
+      "remainingDays": null,
+      "status": "오늘오픈",
+      "admissionCondition": "사전예약&현장대기",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20261106_21/1793946216245W7kkv_JPEG/%C7%F6%BC%F6%B8%B73.jpg",
+      "roadAddress": "청파로 74 본관 1층 팝업존 C-120호",
+      "commonAddress": "서울 용산구",
+      "district": "용산구",
+      "bookingOpenDatetime": null,
+      "bookingOpenHistory": [
+        "2026-12-04T00:33:51.507173+09:00"
+      ],
+      "bookingOpenAuto": "",
+      "bookingOpenAutoCheckedAt": "2026-12-04T00:33:53.723760+09:00",
+      "bookingPaused": false,
+      "saleStartDate": "",
+      "bookingNotified": true,
+      "bookingUrlCheckedAt": "2026-12-04T00:33:51.507173+09:00",
+      "bookingItemCheckedAt": "2026-12-04T00:33:51.507173+09:00",
+      "discoveredAt": "2026-12-04T00:33:51.507173+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
+      "lastBookingNotifiedAt": "2026-12-04T00:33:53.723758+09:00",
+      "bookingIsOpened": true,
+      "bookingLinkNotified": true
     },
     {
       "id": "2034634700",
@@ -674,7 +707,7 @@
       "bookingUrlCheckedAt": "2026-11-30T19:23:50.570330+09:00",
       "bookingItemCheckedAt": "2026-11-30T19:23:50.570330+09:00",
       "discoveredAt": "2026-11-18T10:54:57.306178+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-12-01T09:04:24.973429+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -704,7 +737,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-09-18T12:59:40.407183+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -734,7 +767,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-09-15T22:53:36.442252+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -764,7 +797,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-24T16:42:00.166719+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -794,7 +827,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-20T10:53:40.651216+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -827,7 +860,7 @@
       "bookingUrlCheckedAt": "2026-11-26T14:40:05.558953+09:00",
       "bookingItemCheckedAt": "2026-11-26T14:40:05.558953+09:00",
       "discoveredAt": "2026-11-26T14:40:05.558953+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-26T14:40:11.956858+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -859,7 +892,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": "2026-09-28T11:04:39.420550+09:00",
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-09-08T11:26:28.723515+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -897,7 +930,7 @@
       "bookingUrlCheckedAt": "2026-11-20T17:30:13.320386+09:00",
       "bookingItemCheckedAt": "2026-11-20T17:30:13.320386+09:00",
       "discoveredAt": "2026-11-09T10:21:15.723367+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-20T17:30:17.380905+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -929,7 +962,7 @@
       "bookingUrlCheckedAt": "2026-12-01T11:43:28.063230+09:00",
       "bookingItemCheckedAt": "2026-12-01T11:43:28.063230+09:00",
       "discoveredAt": "2026-12-01T10:14:27.073984+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-12-01T19:03:42.390444+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -959,7 +992,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": "2026-09-28T11:04:39.420550+09:00",
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-09-08T11:26:30.905885+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -989,7 +1022,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -1021,7 +1054,7 @@
       "bookingUrlCheckedAt": "2026-11-26T17:31:46.162431+09:00",
       "bookingItemCheckedAt": "2026-11-26T17:31:46.162431+09:00",
       "discoveredAt": "2026-11-20T17:46:42.805249+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-26T17:31:48.199025+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -1051,7 +1084,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -1081,10 +1114,82 @@
       "bookingUrlCheckedAt": "2026-09-28T08:43:49.227639+09:00",
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
+    },
+    {
+      "id": "3267073458",
+      "name": "RIBBONBIT 26 WINTER POP-UP",
+      "hasBooking": false,
+      "bookingUrl": "https://m.booking.naver.com/booking/12/bizes/1789617/items/8268373",
+      "bookingBusinessId": "1789617",
+      "operationStart": "26.12.11.",
+      "operationEnd": "26.12.13.",
+      "remainingDays": 7,
+      "status": "D-7",
+      "admissionCondition": "사전예약",
+      "imageUrl": "https://naverbooking-phinf.pstatic.net/20261130_139/1796021153744GAiVm_JPEG/image.jpg",
+      "roadAddress": "상원길 82 2층",
+      "commonAddress": "서울 성동구",
+      "district": "성동구",
+      "bookingOpenDatetime": null,
+      "bookingOpenHistory": [
+        "2026-11-30T18:13:32.660217+09:00",
+        "2026-12-02T14:21:21.317094+09:00",
+        "2026-12-02T15:32:02.225569+09:00",
+        "2026-12-03T15:22:20.066473+09:00"
+      ],
+      "bookingOpenAuto": "2026-12-02T11:00:00+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-02T11:01:41.620051+09:00",
+      "bookingPaused": false,
+      "saleStartDate": null,
+      "bookingNotified": true,
+      "bookingUrlCheckedAt": "2026-11-30T18:13:32.660217+09:00",
+      "bookingItemCheckedAt": "2026-11-30T18:13:32.660217+09:00",
+      "discoveredAt": "2026-11-26T14:40:05.558953+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
+      "lastBookingNotifiedAt": "2026-12-02T11:01:42.797416+09:00",
+      "bookingIsOpened": true,
+      "bookingLinkNotified": true
+    },
+    {
+      "id": "1755679451",
+      "name": "글램팜 팝업- 백스테이지 인 성수",
+      "hasBooking": false,
+      "bookingUrl": "https://m.booking.naver.com/booking/12/bizes/1787305/items/8258875",
+      "bookingBusinessId": "1787305",
+      "operationStart": "26.12.05.",
+      "operationEnd": "26.12.13.",
+      "remainingDays": 1,
+      "status": "D-1",
+      "admissionCondition": "사전예약&현장대기",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20261130_180/1796046292005obqvD_JPEG/edited-1796046291640-0.jpg",
+      "roadAddress": "성수이로 72 스테이지 엑스 성수 차봇",
+      "commonAddress": "서울 성동구",
+      "district": "성동구",
+      "bookingOpenDatetime": null,
+      "bookingOpenHistory": [
+        "2026-11-25T14:11:24.084099+09:00",
+        "2026-11-30T23:49:00.815287+09:00",
+        "2026-12-01T10:22:34.617759+09:00",
+        "2026-12-01T12:05:04.330905+09:00",
+        "2026-12-02T13:44:36.456431+09:00",
+        "2026-12-02T19:57:04.252978+09:00"
+      ],
+      "bookingOpenAuto": "2026-11-28T10:00:00+09:00",
+      "bookingOpenAutoCheckedAt": "2026-11-28T10:02:05.173487+09:00",
+      "bookingPaused": false,
+      "saleStartDate": null,
+      "bookingNotified": true,
+      "bookingUrlCheckedAt": "2026-11-25T14:11:24.084099+09:00",
+      "bookingItemCheckedAt": "2026-11-25T14:11:24.084099+09:00",
+      "discoveredAt": "2026-11-24T18:29:52.953860+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
+      "lastBookingNotifiedAt": "2026-11-30T23:49:00.815633+09:00",
+      "bookingIsOpened": true,
+      "bookingLinkNotified": true
     },
     {
       "id": "3588610138",
@@ -1158,80 +1263,8 @@
       "bookingUrlCheckedAt": "2026-11-23T00:35:42.199454+09:00",
       "bookingItemCheckedAt": "2026-11-23T00:35:42.199454+09:00",
       "discoveredAt": "2026-11-20T14:52:12.551694+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-23T00:35:44.578521+09:00",
-      "bookingIsOpened": true,
-      "bookingLinkNotified": true
-    },
-    {
-      "id": "3267073458",
-      "name": "RIBBONBIT 26 WINTER POP-UP",
-      "hasBooking": false,
-      "bookingUrl": "https://m.booking.naver.com/booking/12/bizes/1789617/items/8268373",
-      "bookingBusinessId": "1789617",
-      "operationStart": "26.12.11.",
-      "operationEnd": "26.12.13.",
-      "remainingDays": 7,
-      "status": "D-7",
-      "admissionCondition": "사전예약",
-      "imageUrl": "https://naverbooking-phinf.pstatic.net/20261130_139/1796021153744GAiVm_JPEG/image.jpg",
-      "roadAddress": "상원길 82 2층",
-      "commonAddress": "서울 성동구",
-      "district": "성동구",
-      "bookingOpenDatetime": null,
-      "bookingOpenHistory": [
-        "2026-11-30T18:13:32.660217+09:00",
-        "2026-12-02T14:21:21.317094+09:00",
-        "2026-12-02T15:32:02.225569+09:00",
-        "2026-12-03T15:22:20.066473+09:00"
-      ],
-      "bookingOpenAuto": "2026-12-02T11:00:00+09:00",
-      "bookingOpenAutoCheckedAt": "2026-12-02T11:01:41.620051+09:00",
-      "bookingPaused": false,
-      "saleStartDate": null,
-      "bookingNotified": true,
-      "bookingUrlCheckedAt": "2026-11-30T18:13:32.660217+09:00",
-      "bookingItemCheckedAt": "2026-11-30T18:13:32.660217+09:00",
-      "discoveredAt": "2026-11-26T14:40:05.558953+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
-      "lastBookingNotifiedAt": "2026-12-02T11:01:42.797416+09:00",
-      "bookingIsOpened": true,
-      "bookingLinkNotified": true
-    },
-    {
-      "id": "1755679451",
-      "name": "글램팜 팝업- 백스테이지 인 성수",
-      "hasBooking": false,
-      "bookingUrl": "https://m.booking.naver.com/booking/12/bizes/1787305/items/8258875",
-      "bookingBusinessId": "1787305",
-      "operationStart": "26.12.05.",
-      "operationEnd": "26.12.13.",
-      "remainingDays": 1,
-      "status": "D-1",
-      "admissionCondition": "사전예약&현장대기",
-      "imageUrl": "https://ldb-phinf.pstatic.net/20261130_180/1796046292005obqvD_JPEG/edited-1796046291640-0.jpg",
-      "roadAddress": "성수이로 72 스테이지 엑스 성수 차봇",
-      "commonAddress": "서울 성동구",
-      "district": "성동구",
-      "bookingOpenDatetime": null,
-      "bookingOpenHistory": [
-        "2026-11-25T14:11:24.084099+09:00",
-        "2026-11-30T23:49:00.815287+09:00",
-        "2026-12-01T10:22:34.617759+09:00",
-        "2026-12-01T12:05:04.330905+09:00",
-        "2026-12-02T13:44:36.456431+09:00",
-        "2026-12-02T19:57:04.252978+09:00"
-      ],
-      "bookingOpenAuto": "2026-11-28T10:00:00+09:00",
-      "bookingOpenAutoCheckedAt": "2026-11-28T10:02:05.173487+09:00",
-      "bookingPaused": false,
-      "saleStartDate": null,
-      "bookingNotified": true,
-      "bookingUrlCheckedAt": "2026-11-25T14:11:24.084099+09:00",
-      "bookingItemCheckedAt": "2026-11-25T14:11:24.084099+09:00",
-      "discoveredAt": "2026-11-24T18:29:52.953860+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
-      "lastBookingNotifiedAt": "2026-11-30T23:49:00.815633+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
     },
@@ -1262,7 +1295,7 @@
       "bookingUrlCheckedAt": "2026-12-01T11:32:40.265800+09:00",
       "bookingItemCheckedAt": "2026-12-01T11:32:40.265800+09:00",
       "discoveredAt": "2026-12-01T11:32:40.265800+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-12-01T12:05:06.611386+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -1298,7 +1331,7 @@
       "bookingUrlCheckedAt": "2026-12-01T21:50:24.037590+09:00",
       "bookingItemCheckedAt": "2026-12-01T21:50:24.037590+09:00",
       "discoveredAt": "2026-11-23T17:38:31.558357+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-12-01T21:50:28.156404+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -1330,7 +1363,7 @@
       "bookingUrlCheckedAt": "2026-11-19T17:15:51.844150+09:00",
       "bookingItemCheckedAt": "2026-11-19T17:15:51.844150+09:00",
       "discoveredAt": "2026-11-18T18:15:48.178104+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-11-19T17:15:54.542775+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -1360,7 +1393,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -1390,7 +1423,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -1420,7 +1453,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-20T10:53:40.651216+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -1452,7 +1485,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-09-10T18:41:18.677803+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -1482,7 +1515,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-01T00:33:22.537607+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -1512,7 +1545,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": "2026-09-28T11:04:39.420550+09:00",
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-09-08T11:26:31.895660+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -1542,7 +1575,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-25T11:44:14.601097+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -1574,7 +1607,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-09-30T15:38:23.730890+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -1604,7 +1637,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-11-23T17:11:36.437365+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -1636,7 +1669,7 @@
       "bookingUrlCheckedAt": "2026-12-03T12:22:41.799717+09:00",
       "bookingItemCheckedAt": "2026-12-03T12:22:41.799717+09:00",
       "discoveredAt": "2026-11-25T12:05:51.254434+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-12-03T12:22:44.792874+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -1668,7 +1701,7 @@
       "bookingUrlCheckedAt": "2026-11-13T15:21:03.634718+09:00",
       "bookingItemCheckedAt": "2026-11-13T15:21:03.634718+09:00",
       "discoveredAt": "2026-11-09T18:22:47.628287+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -1698,7 +1731,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-12-03T11:31:37.150340+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -1731,7 +1764,7 @@
       "bookingUrlCheckedAt": "2026-11-24T15:24:39.831601+09:00",
       "bookingItemCheckedAt": "2026-11-24T15:24:39.831601+09:00",
       "discoveredAt": "2026-11-24T11:00:43.118269+09:00",
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": true,
       "bookingLinkNotified": true
@@ -1761,7 +1794,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-09-15T22:53:38.574706+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -1794,7 +1827,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-04T00:28:19.089529+09:00",
+      "lastSeenAt": "2026-12-04T00:33:51.507054+09:00",
       "lastBookingNotifiedAt": "2026-09-15T22:53:37.553206+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -1921,13 +1954,6 @@
     }
   ],
   "alerts": [
-    {
-      "type": "booking_link",
-      "place_id": "2097230380",
-      "place_name": "[와일드리프트] 2026 와일드 라운드: 스매쉬",
-      "booking_url": "https://m.booking.naver.com/booking/12/bizes/1768196/items/8176192",
-      "ts": "2026-11-03T14:34:09.750610+09:00"
-    },
     {
       "type": "new_popup",
       "place_id": "2088576982",
@@ -3320,6 +3346,13 @@
       "place_name": "뮷즈 팝업스토어 <안녕하길>",
       "booking_url": "https://m.booking.naver.com/booking/12/bizes/1792047/items/8278891",
       "ts": "2026-12-03T12:22:41.799717+09:00"
+    },
+    {
+      "type": "booking_open",
+      "place_id": "2070687712",
+      "place_name": "아트스튜디오 플로 도자기 체험 팝업",
+      "booking_url": "https://m.booking.naver.com/booking/12/bizes/1749342/items/8104851",
+      "ts": "2026-12-04T00:33:51.507173+09:00"
     }
   ],
   "seen_place_ids": [
@@ -3526,6 +3559,7 @@
     "2069285502",
     "2069912344",
     "2070202228",
+    "2070687712",
     "2070762822",
     "2070822797",
     "2071074882",
@@ -3614,23 +3648,23 @@
     "manual-1672804-7977719"
   ],
   "discovery_stats": {
-    "checked_at": "2026-12-04T00:28:19.089643+09:00",
+    "checked_at": "2026-12-04T00:33:51.507173+09:00",
     "areas_total": 38,
     "areas_ok": 38,
     "areas_failed": 0,
     "areas_empty": 0,
-    "candidate_items": 1075,
-    "presale_items": 186,
-    "after_district_filter": 123,
+    "candidate_items": 1069,
+    "presale_items": 188,
+    "after_district_filter": 125,
     "fallback_matched": 0,
-    "unique_place_ids": 51,
-    "tracked_places": 55,
-    "new_places": 0,
-    "last_new_place_at": "2026-12-03T11:31:37.150340+09:00",
+    "unique_place_ids": 52,
+    "tracked_places": 56,
+    "new_places": 1,
+    "last_new_place_at": "2026-12-04T00:33:51.507173+09:00",
     "admission_names": {
-      "(없음)": 594,
-      "현장대기": 295,
-      "사전예약&현장대기": 151,
+      "(없음)": 589,
+      "현장대기": 292,
+      "사전예약&현장대기": 153,
       "사전예약": 35
     },
     "stale_warned_at": "2026-11-29T13:51:32.460046+09:00",
@@ -4837,6 +4871,7 @@
     "2067695542",
     "2069285502",
     "2070202228",
+    "2070687712",
     "2071088201",
     "2071929502",
     "2072243353",
@@ -5022,6 +5057,7 @@
     "1299687821": "https://m.booking.naver.com/booking/5/bizes/1784727/items/8249006",
     "2072243353": "https://m.booking.naver.com/booking/12/bizes/1778302/items/8216622",
     "3035218383": "https://m.booking.naver.com/booking/12/bizes/1789403/items/8267464",
-    "3212822563": "https://m.booking.naver.com/booking/12/bizes/1792047/items/8278891"
+    "3212822563": "https://m.booking.naver.com/booking/12/bizes/1792047/items/8278891",
+    "2070687712": "https://m.booking.naver.com/booking/12/bizes/1749342/items/8104851"
   }
 }
