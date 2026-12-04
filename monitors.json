@@ -2,13 +2,6 @@
   "ntfy_topic": "naver-booking-alert",
   "monitors": [
     {
-      "id": "mwbpwevb",
-      "name": "THE WINTER - GUESS 2026 POP UP",
-      "url": "https://m.booking.naver.com/booking/12/bizes/1776882/items/8211177",
-      "enabled": false,
-      "target_dates": []
-    },
-    {
       "id": "mws02g5u",
       "name": "테팔 얌스토랑",
       "url": "https://m.booking.naver.com/booking/12/bizes/1781856/items/8238428",
