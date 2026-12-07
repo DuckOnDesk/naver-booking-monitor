@@ -1729,6 +1729,34 @@ def prune_stock_records(alerted: dict, today_str: str) -> None:
             alerted.pop(k)
 
 
+def drop_stale_stock(alerted: dict, item_id: str, name: str, live_dates, today_str: str,
+                     now_str: str = "") -> list[str]:
+    """이번 회차에 판매 날짜로 안 잡힌 날의 재고 스냅샷을 지운다. 지운 날짜 목록을 돌려준다.
+
+    판매 일정에서 빠진 날짜는 더 감시하지 않으니 스냅샷도 갱신되지 않는다. 그대로 두면
+    재고 페이지가 마지막 숫자를 계속 '자리 있음'으로 보여 준다 — 2026-12-07 티파니앤코:
+    12/21~23이 12/1에 잡힌 '잔여 5~6'으로 남았는데, 그 사이 판매 일정은 12/20까지로
+    줄어 예약 페이지에는 그 날짜가 없었다. 날짜가 다시 판매로 잡히면 처음 보는 날처럼
+    새 스냅샷을 만든다 (직전 스냅샷이 없으면 변동 알림을 보내지 않는다).
+    """
+    live = set(live_dates)
+    prefix = f"{item_id}:"
+    dropped = []
+    for k in list(alerted.keys()):
+        if not (k.startswith(prefix) and k.endswith((STOCK_KEY_SUFFIX, SCOPE_KEY_SUFFIX))):
+            continue
+        datekey = k[len(prefix):].split(":", 1)[0]
+        if len(datekey) != 10 or datekey < today_str or datekey in live:
+            continue
+        alerted.pop(k)
+        if k.endswith(STOCK_KEY_SUFFIX):
+            dropped.append(datekey)
+    if dropped:
+        print(f"[{now_str}] — {name} 판매 일정에서 빠진 날짜 재고 기록 정리: "
+              f"{', '.join(sorted(dropped))}", flush=True)
+    return sorted(dropped)
+
+
 def _auto_book_cfg(item: dict) -> dict | None:
     """monitors.json의 auto_book 설정 정규화. 비활성/미설정이면 None.
 
@@ -3497,6 +3525,9 @@ def check_all(monitors: list, ntfy_topic: str, alerted: dict,
                           f"— {name} 운영 기간({avail_start}~{avail_end}) 외 날짜 "
                           f"{len(effective_dates)-len(trimmed)}개 제외", now_str=now_str)
             effective_dates = trimmed
+
+        if not target_dates_only:
+            drop_stale_stock(alerted, item_id, name, effective_dates, today_str, now_str)
 
         # 아래 루프가 날짜마다 슬롯을 하나씩 부른다 → 미리 동시에 받아 둔다.
         # 루프가 건너뛸 날짜(지난 날짜, 오늘인데 감시 시간대가 이미 지남)는 뺀다.
