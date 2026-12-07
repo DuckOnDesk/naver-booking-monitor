@@ -85,6 +85,13 @@
       "url": "https://m.booking.naver.com/booking/12/bizes/1789403/items/8267464",
       "enabled": true,
       "target_dates": []
+    },
+    {
+      "id": "mxcj8z62",
+      "name": "디즈니 스타라이트 빌리지",
+      "url": "https://m.booking.naver.com/booking/12/bizes/1793156/items/8283518",
+      "enabled": true,
+      "target_dates": []
     }
   ],
   "account_names": {
