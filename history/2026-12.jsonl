@@ -2603,3 +2603,4 @@
 {"ts": "2026-12-08T07:07:11+09:00", "kind": "alert", "item": "mwvd9nxw", "name": "네스프레소", "date": "2026-12-17", "level": "open", "title": "🎉 네스프레소 예약 가능!", "slots": {"14:00": 2}}
 {"ts": "2026-12-08T07:08:18+09:00", "kind": "stock", "item": "mx8rswjk", "name": "ChatGPT 닷생본부", "date": "2026-12-19", "change": "예약 변동(예약 발생)", "stock": [660, 660], "booked": [481, 482], "slots": {"17:00": {"from": [90, 49], "to": [90, 50]}}, "scope": ""}
 {"ts": "2026-12-08T07:11:17+09:00", "kind": "stock", "item": "mx8rswjk", "name": "ChatGPT 닷생본부", "date": "2026-12-19", "change": "예약 변동(예약 발생)", "stock": [660, 660], "booked": [482, 483], "slots": {"17:00": {"from": [90, 50], "to": [90, 51]}}, "scope": ""}
+{"ts": "2026-12-08T07:19:18+09:00", "kind": "stock", "item": "mx8rswjk", "name": "ChatGPT 닷생본부", "date": "2026-12-17", "change": "예약 변동(예약 발생)", "stock": [630, 630], "booked": [454, 455], "slots": {"16:00": {"from": [90, 51], "to": [90, 52]}}, "scope": ""}
