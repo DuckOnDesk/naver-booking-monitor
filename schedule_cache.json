@@ -6,9 +6,9 @@
     "available_end": "2026-12-19",
     "hour_from": "12:30",
     "hour_to": "15:30",
-    "checked_at": "2026-12-08T11:12:44.838651+09:00",
-    "booking_available_code": "RI02",
-    "booking_available_value": 1,
+    "checked_at": "2026-12-08T12:13:05.022135+09:00",
+    "booking_available_code": "RI01",
+    "booking_available_value": 0,
     "restriction_ok": true,
     "max_person_booking_count": 2
   },
