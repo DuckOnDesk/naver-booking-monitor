@@ -81,6 +81,13 @@
       "url": "https://m.booking.naver.com/booking/12/bizes/1793156/items/8283518",
       "enabled": false,
       "target_dates": []
+    },
+    {
+      "id": "mxfxkegx",
+      "name": "벨벳바니 성수 무신사뷰티스페이스1 팝업스토어",
+      "url": "https://m.booking.naver.com/booking/12/bizes/1798754/items/8305611",
+      "enabled": true,
+      "target_dates": []
     }
   ],
   "account_names": {
