@@ -3343,3 +3343,5 @@
 {"ts": "2026-12-09T09:47:22+09:00", "kind": "alert", "item": "mx8rswjk", "name": "ChatGPT 닷생본부", "date": "2026-12-17", "level": "closed", "title": "🔒 ChatGPT 닷생본부 자리 있음 (예약창 닫힘)", "slots": {"13:00": 1}}
 {"ts": "2026-12-09T09:48:23+09:00", "kind": "stock", "item": "mx8rswjk", "name": "ChatGPT 닷생본부", "date": "2026-12-18", "change": "예약 변동(예약 취소)", "stock": [210, 210], "booked": [210, 209], "slots": {"15:00": {"from": [30, 30], "to": [30, 29]}}, "scope": ""}
 {"ts": "2026-12-09T09:48:23+09:00", "kind": "alert", "item": "mx8rswjk", "name": "ChatGPT 닷생본부", "date": "2026-12-18", "level": "closed", "title": "🔒 ChatGPT 닷생본부 자리 있음 (예약창 닫힘)", "slots": {"15:00": 1}}
+{"ts": "2026-12-09T09:52:23+09:00", "kind": "stock", "item": "mx8rswjk", "name": "ChatGPT 닷생본부", "date": "2026-12-19", "change": "예약 변동(예약 취소)", "stock": [620, 620], "booked": [620, 619], "slots": {"13:20": {"from": [60, 60], "to": [60, 59]}}, "scope": ""}
+{"ts": "2026-12-09T09:52:23+09:00", "kind": "alert", "item": "mx8rswjk", "name": "ChatGPT 닷생본부", "date": "2026-12-19", "level": "closed", "title": "🔒 ChatGPT 닷생본부 자리 있음 (예약창 닫힘)", "slots": {"13:20": 1}}
