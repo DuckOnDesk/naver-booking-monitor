@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:56:31.728032+09:00",
+  "updated_at": "2026-12-09T21:56:43.176705+09:00",
   "watched_places": [
     "1299687821",
     "1755679451",
@@ -149,7 +149,7 @@
         "2026-12-09T06:16:07.629569+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-09T21:26:38.199273+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-09T21:56:41.778011+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": false,
@@ -1001,7 +1001,7 @@
         "2026-11-26T17:31:46.162431+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-09T21:26:37.102949+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-09T21:56:42.491430+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -3536,7 +3536,7 @@
     "manual-1672804-7977719"
   ],
   "discovery_stats": {
-    "checked_at": "2026-12-09T21:56:31.725681+09:00",
+    "checked_at": "2026-12-09T21:56:41.777806+09:00",
     "areas_total": 38,
     "areas_ok": 0,
     "areas_failed": 38,
