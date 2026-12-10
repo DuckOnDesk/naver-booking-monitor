@@ -5241,10 +5241,6 @@
     ]
   },
   "mxh4zuxv:2026-12-31:scope": "18:00-24:00",
-  "mxh4zuxv:url_closed": 1,
-  "mxh4zuxv:2026-12-25:closed": {
-    "19:00": 1
-  },
   "mx34if6p:2026-12-26:stock": {
     "11:00": [
       1,
@@ -5274,6 +5270,9 @@
   "mx34if6p:2026-12-26:scope": "",
   "mxfxkegx:url_closed": 1,
   "mxfxkegx:2026-12-20:closed": {
+    "19:00": 1
+  },
+  "mxh4zuxv:2026-12-25": {
     "19:00": 1
   }
 }
