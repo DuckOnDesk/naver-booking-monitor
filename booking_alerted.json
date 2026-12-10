@@ -4155,7 +4155,7 @@
     ],
     "13:00": [
       5,
-      5
+      3
     ],
     "13:30": [
       5,
@@ -4211,7 +4211,7 @@
     ]
   },
   "mxfxkegx:2026-12-16:scope": "",
-  "mxfxkegx:stock_at": "2026-12-11T01:38:30+09:00",
+  "mxfxkegx:stock_at": "2026-12-11T07:23:41+09:00",
   "mxfxkegx:2026-12-17:stock": {
     "11:00": [
       5,
@@ -5268,5 +5268,8 @@
     ]
   },
   "mx34if6p:2026-12-26:scope": "",
-  "mxfxkegx:url_closed": 1
+  "mxfxkegx:url_closed": 1,
+  "mxfxkegx:2026-12-16:closed": {
+    "13:00": 2
+  }
 }
