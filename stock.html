@@ -135,10 +135,36 @@
 <script>
 const OWNER = 'DuckOnDesk';
 const REPO  = 'naver-booking-monitor';
-const RAW   = `https://raw.githubusercontent.com/${OWNER}/${REPO}/main`;
+const RAW   = `https://raw.githubusercontent.com/${OWNER}/${REPO}`;
 
-// raw.githubusercontent는 몇 분간 캐시된다. 타임스탬프로 매번 새로 받는다.
-const fresh = p => `${RAW}/${p}?_=${Date.now()}`;
+// raw의 main 주소는 최대 5분간 캐시되고, 뒤에 ?_=시각을 붙여도 캐시를 못 피한다
+// (쿼리를 무시한다). 커밋 주소로 받으면 내용이 바뀔 일이 없어 늘 정확하다.
+// 그래서 최신 커밋 번호만 API로 묻고, 파일은 그 커밋 주소에서 받는다.
+let headSha = null;
+const fresh = p => `${RAW}/${headSha || 'main'}/${p}`;
+
+// 감시 페이지(index.html)에 저장해 둔 토큰이 있으면 같이 쓴다. 토큰이 없으면 GitHub가
+// 시간당 60번까지만 답해 주므로 자동 확인을 2분 간격으로 늦춘다.
+let pat = localStorage.getItem('gh_pat') || '';
+const pollMs = () => pat ? 15000 : 120000;
+
+// 최신 커밋 번호. 못 받으면 null (호출한 쪽이 main 주소로 받는다 — 최대 5분 늦다).
+async function fetchHead() {
+  const ask = token => fetch(`https://api.github.com/repos/${OWNER}/${REPO}/commits/main`, {
+    cache: 'no-store',
+    headers: { Accept: 'application/vnd.github.sha', ...(token ? { Authorization: `token ${token}` } : {}) },
+  });
+  try {
+    let r = await ask(pat);
+    if (pat && (r.status === 401 || r.status === 403 || r.status === 404)) {
+      pat = '';               // 만료됐거나 권한 없는 토큰 — 이 화면에서는 토큰 없이 본다
+      r = await ask('');
+    }
+    return r.ok ? (await r.text()).trim() : null;
+  } catch {
+    return null;
+  }
+}
 
 const $ = id => document.getElementById(id);
 const WD = ['월','화','수','목','금','토','일'];
@@ -453,11 +479,12 @@ function showTab(which) {
   $('view-hist').classList.toggle('hide', which === 'now');
   // 탭을 누를 때마다 새로 받는다. 페이지를 열 때 한 번만 받으면 열어 둔 채로
   // 지나간 회차가 화면에 안 들어온다 (모니터는 회차마다 커밋한다).
-  if (which === 'hist') loadMonth();
+  if (which === 'hist') fetchHead().then(h => { if (h) headSha = h; loadMonth(); });
   else refreshNow();
 }
 
-async function fetchNow() {
+async function fetchNow(head) {
+  headSha = head === undefined ? await fetchHead() : head;
   const [cfg, al, sc] = await Promise.all([
     getJSON('monitors.json'), getJSON('booking_alerted.json'), getJSON('schedule_cache.json'),
   ]);
@@ -468,18 +495,31 @@ async function fetchNow() {
 // 이미 그려 둔 현황 위에 덮어쓴다. 받아 오다 실패하면 보던 값을 그대로 두고
 // 머리글에만 알린다 — 한 번 튕겼다고 화면을 비울 이유는 없다.
 let refreshing = false;
-async function refreshNow() {
+async function refreshNow(head) {
   if (refreshing) return;
   refreshing = true;
   try {
-    await fetchNow();
+    await fetchNow(head);
     renderNow();
     renderStatus();
   } catch (e) {
+    headSha = null;           // 다음 자동 확인 때 같은 커밋이라도 다시 받는다
+    renderStatus();
     $('status').textContent += ' · 새로 받기 실패';
   } finally {
     refreshing = false;
   }
+}
+
+// 화면을 보고 있는 동안 새 커밋이 올라왔는지 보고, 있을 때만 다시 받는다.
+async function poll() {
+  if (document.hidden || refreshing) return;
+  const head = await fetchHead();
+  if (head && head !== headSha) await refreshNow(head);
+}
+
+function schedulePoll() {
+  setTimeout(async () => { await poll(); schedulePoll(); }, pollMs());
 }
 
 // 머리글에는 페이지를 연 시각이 아니라 재고를 실제로 받아 둔 시각을 적는다.
@@ -509,6 +549,9 @@ async function init() {
     // 열어 둔 채로 두면 데이터는 그대로인데 시간만 흐른다. 그만큼 더 묵은 값이라는
     // 뜻이므로 "몇 분 전"을 1분마다 다시 적는다 (네트워크는 타지 않는다).
     setInterval(renderStatus, 60000);
+    schedulePoll();
+    // 알림을 보고 이 화면으로 돌아온 순간이 제일 급하다 — 간격을 기다리지 않는다.
+    document.addEventListener('visibilitychange', poll);
   } catch (e) {
     $('status').textContent = '불러오기 실패';
     $('view-now').innerHTML = `<div class="empty">데이터를 읽지 못했습니다.<br>${e.message}</div>`;

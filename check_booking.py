@@ -3198,7 +3198,12 @@ def check_booking_accessible(url: str) -> bool:
 
 
 def check_all(monitors: list, ntfy_topic: str, alerted: dict,
-              watcher: "NewItemWatcher | None" = None) -> None:
+              watcher: "NewItemWatcher | None" = None, publish=None) -> None:
+    """publish: 새로 등록된 항목의 첫 재고를 기록하면 부르는 콜백 (재고 페이지 즉시 반영용).
+
+    테스트가 check_all을 직접 부르므로 기본은 None이다. 여기서 바로 커밋하면 테스트가
+    실제 저장소에 푸시한다.
+    """
     now_kst = datetime.now(timezone(timedelta(hours=9)))
     now_str = now_kst.strftime("%H:%M:%S")
     today_str = now_kst.strftime("%Y-%m-%d")
@@ -3453,6 +3458,7 @@ def check_all(monitors: list, ntfy_topic: str, alerted: dict,
         # 날짜는 접어야 하는데, 그 여부는 아래 분기를 다 지나야 정해진다.
         pending_stock: list[tuple[str, dict]] = []
         slot_alerted: set = set()        # 이번 회차에 자리 알림이 나간 날짜
+        stock_at_before = alerted.get(f"{item_id}{STOCK_AT_SUFFIX}")
 
         result = check_availability(parsed["biz_id"], parsed["item_id"], parsed["service_id"], target_dates_only)
         if result is None:
@@ -3915,6 +3921,14 @@ def check_all(monitors: list, ntfy_topic: str, alerted: dict,
             log_state(f"{item_id}:status", f"⏸ {name} — 자리 없음, 예약창 확인 생략",
                       sig="확인생략", now_str=now_str)
 
+        # 알림은 바로 나가는데 재고 페이지는 회차 끝 커밋을 기다렸다 (2026-12-15 듀오마트:
+        # 17:46:24 알림 → 17:47:12 커밋). 새로 등록한 항목의 첫 재고는 나머지 항목을 기다리지
+        # 않고 올린다. 이미 있던 항목의 변동(취소표·재고 추가 포함)은 회차 끝 커밋에
+        # 맡긴다 — 푸시마다 2~3초씩 감시가 멈춘다. 자동예약 디스패치보다는 뒤에 둔다.
+        if (publish is not None and stock_at_before is None
+                and f"{item_id}{STOCK_AT_SUFFIX}" in alerted):
+            publish()
+
     if limit_skipped:
         print(f"[{now_str}] ⏭ 네이버 속도 제한 — 이번 회차 나머지 {len(limit_skipped)}개 건너뜀 "
               f"({', '.join(limit_skipped)})", flush=True)
@@ -4356,6 +4370,15 @@ def commit_alerted(extra_paths: list | tuple = ()) -> None:
     commit_files(paths, "data: 알림 상태 저장 [skip ci]", label)
 
 
+def publish_state(alerted: dict) -> None:
+    """알림 상태와 쌓인 이력을 저장하고, 바뀐 게 있으면 커밋/푸시한다."""
+    # 이력은 상태 파일과 같은 커밋에 실어 보낸다. 상태가 그대로여도 이력이
+    # 쌓였으면 커밋한다 — 안 그러면 런이 끝날 때 그 줄이 통째로 사라진다.
+    hist_paths = flush_history()
+    if save_alerted(alerted) or hist_paths:
+        commit_alerted(hist_paths)
+
+
 def save_schedule_cache(cache: dict) -> bool:
     """schedule_cache.json 갱신. 내용이 바뀐 경우에만 True 반환."""
     try:
@@ -4513,17 +4536,14 @@ def main():
         global _rate_limit_hits
         _rate_limit_hits = 0
         try:
-            check_all(watcher.reset(monitors), ntfy_topic, alerted, watcher)
+            check_all(watcher.reset(monitors), ntfy_topic, alerted, watcher,
+                      publish=lambda: publish_state(alerted))
         except Exception as exc:
             print(f"[오류] check_all 예외: {exc}", flush=True)
         restart = decide_anon_restart(alerted)
         flush_block_notices(ntfy_topic)
 
-        # 이력은 상태 파일과 같은 커밋에 실어 보낸다. 상태가 그대로여도 이력이
-        # 쌓였으면 커밋한다 — 안 그러면 런이 끝날 때 그 줄이 통째로 사라진다.
-        hist_paths = flush_history()
-        if save_alerted(alerted) or hist_paths:
-            commit_alerted(hist_paths)
+        publish_state(alerted)
         if restart:
             # 워크플로의 '다음 실행 즉시 트리거' 스텝이 새 러너를 띄운다
             print("비로그인 접속 제한 — 새 실행으로 넘김", flush=True)
