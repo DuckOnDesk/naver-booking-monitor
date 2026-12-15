@@ -105,6 +105,13 @@
         "2026-12-26",
         "2026-12-27"
       ]
+    },
+    {
+      "id": "mxogilx3",
+      "name": "듀오링고 듀오마트 서울",
+      "url": "https://m.booking.naver.com/booking/12/bizes/1801165/items/8315555",
+      "enabled": true,
+      "target_dates": []
     }
   ],
   "account_names": {
