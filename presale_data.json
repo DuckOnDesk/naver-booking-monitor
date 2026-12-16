@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:38:10.765370+09:00",
+  "updated_at": "2026-12-16T13:38:35.025938+09:00",
   "watched_places": [
     "1299687821",
     "1947831952",
@@ -61,7 +61,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": "2026-09-28T11:04:39.420550+09:00",
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-16T13:38:01.395606+09:00",
+      "lastSeenAt": "2026-12-16T13:38:35.022732+09:00",
       "lastBookingNotifiedAt": "2026-09-08T11:26:30.905885+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -93,7 +93,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-09-10T18:41:18.677803+09:00",
-      "lastSeenAt": "2026-12-16T13:38:01.395606+09:00",
+      "lastSeenAt": "2026-12-16T13:38:35.022732+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -123,7 +123,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": "2026-09-28T11:04:39.420550+09:00",
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-16T13:38:01.395606+09:00",
+      "lastSeenAt": "2026-12-16T13:38:35.022732+09:00",
       "lastBookingNotifiedAt": "2026-09-08T11:26:31.895660+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -153,7 +153,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": "2026-12-14T14:31:05.254727+09:00",
-      "lastSeenAt": "2026-12-16T13:38:01.395606+09:00",
+      "lastSeenAt": "2026-12-16T13:38:35.022732+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -3565,20 +3565,25 @@
     "manual-1672804-7977719"
   ],
   "discovery_stats": {
-    "checked_at": "2026-12-16T13:38:10.763676+09:00",
+    "checked_at": "2026-12-16T13:38:35.022890+09:00",
     "areas_total": 38,
-    "areas_ok": 0,
-    "areas_failed": 38,
+    "areas_ok": 1,
+    "areas_failed": 37,
     "areas_empty": 0,
-    "candidate_items": 0,
-    "presale_items": 0,
-    "after_district_filter": 0,
+    "candidate_items": 57,
+    "presale_items": 10,
+    "after_district_filter": 4,
     "fallback_matched": 0,
-    "unique_place_ids": 0,
+    "unique_place_ids": 4,
     "tracked_places": 53,
     "new_places": 0,
     "last_new_place_at": "2026-12-15T13:10:27.278001+09:00",
-    "admission_names": {},
+    "admission_names": {
+      "현장대기": 26,
+      "(없음)": 21,
+      "사전예약&현장대기": 9,
+      "사전예약": 1
+    },
     "stale_warned_at": "2026-12-13T10:37:39.314799+09:00",
     "structure_warned_at": null
   },
