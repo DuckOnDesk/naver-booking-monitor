@@ -1019,15 +1019,15 @@
   },
   "mxogj1s9": {
     "last_run": {
-      "at": "2026-12-19T06:20:19+09:00",
+      "at": "2026-12-19T06:26:39+09:00",
       "sig": "2026-12-22|12:00",
       "date": "2026-12-22",
       "times": [
         "12:00"
       ],
-      "attempt": 3,
-      "lag_sec": 40.8,
-      "elapsed": 14.4,
+      "attempt": 4,
+      "lag_sec": 55.4,
+      "elapsed": 14.0,
       "account": 1,
       "success": false,
       "dry_run": false,
