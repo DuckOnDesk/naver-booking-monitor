@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:11:45.691636+09:00",
+  "updated_at": "2026-12-19T13:11:56.450619+09:00",
   "watched_places": [
     "1299687821",
     "1947831952",
@@ -3727,12 +3727,12 @@
     "manual-1672804-7977719"
   ],
   "discovery_stats": {
-    "checked_at": "2026-12-19T13:11:45.687297+09:00",
+    "checked_at": "2026-12-19T13:11:56.446994+09:00",
     "areas_total": 38,
-    "areas_ok": 0,
-    "areas_failed": 38,
+    "areas_ok": 1,
+    "areas_failed": 37,
     "areas_empty": 0,
-    "candidate_items": 0,
+    "candidate_items": 3,
     "presale_items": 0,
     "after_district_filter": 0,
     "fallback_matched": 0,
@@ -3740,7 +3740,10 @@
     "tracked_places": 57,
     "new_places": 0,
     "last_new_place_at": "2026-12-19T00:29:14.487836+09:00",
-    "admission_names": {},
+    "admission_names": {
+      "현장대기": 2,
+      "(없음)": 1
+    },
     "stale_warned_at": "2026-12-13T10:37:39.314799+09:00",
     "structure_warned_at": null
   },
