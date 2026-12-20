@@ -138,7 +138,8 @@
       "name": "강남언니 성수 팝업 < 노화전당포 >",
       "url": "https://m.booking.naver.com/booking/12/bizes/1801571/items/8317060",
       "enabled": true,
-      "target_dates": []
+      "target_dates": [],
+      "mute": true
     }
   ],
   "account_names": {
