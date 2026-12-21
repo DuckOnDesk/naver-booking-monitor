@@ -122,7 +122,8 @@
             ]
           }
         }
-      }
+      },
+      "mute": true
     },
     {
       "id": "mxvgyopv",
