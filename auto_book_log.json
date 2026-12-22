@@ -1,5 +1,29 @@
 [
   {
+    "ts": "2026-12-22T20:35:38+09:00",
+    "item_id": "mxogj1s9",
+    "name": "듀오마트 지하실",
+    "date": "2026-12-22",
+    "times": [
+      "21:00"
+    ],
+    "account": 1,
+    "account_name": "betty",
+    "success": false,
+    "dry_run": false,
+    "elapsed": 5.3,
+    "unbookable": false,
+    "api_slots": [
+      {
+        "t": "21:00",
+        "stock": 10,
+        "booked": 9
+      }
+    ],
+    "evidence": null,
+    "message": "시간대 ['21:00'] 중 선택 가능한 것이 없음 (이미 선점됐을 수 있음)"
+  },
+  {
     "ts": "2026-12-22T19:41:37+09:00",
     "item_id": "mxogj1s9",
     "name": "듀오마트 지하실",
@@ -15303,18 +15327,5 @@
     "success": false,
     "dry_run": false,
     "message": "예약 진행 버튼을 찾지 못함"
-  },
-  {
-    "ts": "2026-07-28T23:29:41+09:00",
-    "item_id": "ms4qrh5o",
-    "name": "TFT QWER",
-    "date": "2026-08-17",
-    "times": [
-      "19:30"
-    ],
-    "account": 1,
-    "success": false,
-    "dry_run": false,
-    "message": "시간대 ['19:30'] 중 선택 가능한 것이 없음 (이미 선점됐을 수 있음)"
   }
 ]
