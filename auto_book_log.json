@@ -1,5 +1,49 @@
 [
   {
+    "ts": "2026-12-22T16:10:09+09:00",
+    "item_id": "mxogj1s9",
+    "name": "듀오마트 지하실",
+    "date": "2026-12-22",
+    "times": [
+      "17:00"
+    ],
+    "account": 1,
+    "account_name": "betty",
+    "success": false,
+    "dry_run": false,
+    "elapsed": 7.0,
+    "unbookable": false,
+    "api_slots": [
+      {
+        "t": "17:00",
+        "stock": 10,
+        "booked": 9
+      },
+      {
+        "t": "18:00",
+        "stock": 10,
+        "booked": 10
+      },
+      {
+        "t": "19:00",
+        "stock": 10,
+        "booked": 10
+      },
+      {
+        "t": "20:00",
+        "stock": 10,
+        "booked": 10
+      },
+      {
+        "t": "21:00",
+        "stock": 10,
+        "booked": 10
+      }
+    ],
+    "evidence": null,
+    "message": "시간대 ['17:00'] 중 선택 가능한 것이 없음 (이미 선점됐을 수 있음)"
+  },
+  {
     "ts": "2026-12-22T16:05:44+09:00",
     "item_id": "mxogj1s9",
     "name": "듀오마트 지하실",
@@ -15177,18 +15221,5 @@
     "success": false,
     "dry_run": false,
     "message": "예약 단계에서 로그인 요구 — 계정1 쿠키 만료됨"
-  },
-  {
-    "ts": "2026-07-17T09:24:39+09:00",
-    "item_id": "mqrpw8bh",
-    "name": "아노에틱",
-    "date": "2026-07-18",
-    "times": [
-      "11:00"
-    ],
-    "account": 4,
-    "success": false,
-    "dry_run": false,
-    "message": "확정 단계 실패: 확정 후 완료 페이지 미감지 — 수동 확인 필요(예약됐을 수도 있음)"
   }
 ]
