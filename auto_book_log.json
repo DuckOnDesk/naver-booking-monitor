@@ -1,5 +1,49 @@
 [
   {
+    "ts": "2026-12-22T16:44:07+09:00",
+    "item_id": "mxogj1s9",
+    "name": "듀오마트 지하실",
+    "date": "2026-12-22",
+    "times": [
+      "19:00"
+    ],
+    "account": 1,
+    "account_name": "betty",
+    "success": false,
+    "dry_run": false,
+    "elapsed": 6.2,
+    "unbookable": false,
+    "api_slots": [
+      {
+        "t": "17:00",
+        "stock": 10,
+        "booked": 10
+      },
+      {
+        "t": "18:00",
+        "stock": 10,
+        "booked": 10
+      },
+      {
+        "t": "19:00",
+        "stock": 10,
+        "booked": 9
+      },
+      {
+        "t": "20:00",
+        "stock": 10,
+        "booked": 10
+      },
+      {
+        "t": "21:00",
+        "stock": 10,
+        "booked": 10
+      }
+    ],
+    "evidence": null,
+    "message": "시간대 ['19:00'] 중 선택 가능한 것이 없음 (이미 선점됐을 수 있음)"
+  },
+  {
     "ts": "2026-12-22T16:10:09+09:00",
     "item_id": "mxogj1s9",
     "name": "듀오마트 지하실",
@@ -15203,19 +15247,6 @@
     "date": "2026-07-18",
     "times": [
       "17:30"
-    ],
-    "account": 1,
-    "success": false,
-    "dry_run": false,
-    "message": "예약 단계에서 로그인 요구 — 계정1 쿠키 만료됨"
-  },
-  {
-    "ts": "2026-07-17T21:06:43+09:00",
-    "item_id": "mrdocxab",
-    "name": "토니모리",
-    "date": "2026-07-18",
-    "times": [
-      "16:30"
     ],
     "account": 1,
     "success": false,
