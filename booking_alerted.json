@@ -4428,7 +4428,7 @@
     ]
   },
   "mxogilx3:2026-12-30:scope": "",
-  "mxogj1s9:stock_at": "2026-12-22T21:21:53+09:00",
+  "mxogj1s9:stock_at": "2026-12-22T21:43:06+09:00",
   "mxogj1s9:2026-12-22:stock": {},
   "mxogj1s9:2026-12-22:scope": "",
   "mxogj1s9:2026-12-23:stock": {
@@ -4446,7 +4446,7 @@
     ],
     "13:30": [
       10,
-      10
+      9
     ],
     "14:30": [
       10,
@@ -5439,5 +5439,8 @@
     "17:00": 2
   },
   "mxogj1s9:url_closed": 1,
-  "mxogilx3:url_closed": 1
+  "mxogilx3:url_closed": 1,
+  "mxogj1s9:2026-12-23:closed": {
+    "13:30": 1
+  }
 }
