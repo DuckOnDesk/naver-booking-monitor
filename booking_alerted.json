@@ -3259,7 +3259,7 @@
   "mx8rswjk:url_closed": 1,
   "mx34if6p:2026-12-22:stock": {},
   "mx34if6p:2026-12-22:scope": "",
-  "mxfxkegx:stock_at": "2026-12-22T19:30:47+09:00",
+  "mxfxkegx:stock_at": "2026-12-22T20:41:45+09:00",
   "mxfxkegx:2026-12-22:stock": {},
   "mxfxkegx:2026-12-22:scope": "",
   "mxfxkegx:2026-12-23:stock": {
@@ -3455,7 +3455,7 @@
     ],
     "16:00": [
       5,
-      4
+      5
     ],
     "16:30": [
       5,
@@ -4819,8 +4819,8 @@
   "mxogj1s9:2026-12-30:scope": "",
   "mxogj1s9:auto_book_state": {
     "sig": "2026-12-22|21:00",
-    "attempts": 5,
-    "dispatched_at": "2026-12-22T20:34:54+09:00"
+    "attempts": 6,
+    "dispatched_at": "2026-12-22T20:41:57+09:00"
   },
   "mx34if6p:2026-12-31:stock": {
     "11:00": [
@@ -5448,9 +5448,6 @@
   },
   "mxh4zuxv:2026-12-29:closed": {
     "17:00": 2
-  },
-  "mxfxkegx:2026-12-25:closed": {
-    "16:00": 1
   },
   "mxogilx3:2026-12-22": {
     "21:00": 5
