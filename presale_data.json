@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:32:41.590710+09:00",
+  "updated_at": "2026-12-24T03:37:51.369050+09:00",
   "watched_places": [
     "1947831952",
     "2002133748",
@@ -394,7 +394,7 @@
         "2026-12-23T01:36:33.767132+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-24T03:03:43.150889+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-24T03:37:50.409760+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -3572,25 +3572,20 @@
     "manual-1672804-7977719"
   ],
   "discovery_stats": {
-    "checked_at": "2026-12-24T03:32:36.752977+09:00",
+    "checked_at": "2026-12-24T03:37:50.409371+09:00",
     "areas_total": 38,
-    "areas_ok": 38,
-    "areas_failed": 0,
+    "areas_ok": 0,
+    "areas_failed": 38,
     "areas_empty": 0,
-    "candidate_items": 1104,
-    "presale_items": 165,
-    "after_district_filter": 109,
+    "candidate_items": 0,
+    "presale_items": 0,
+    "after_district_filter": 0,
     "fallback_matched": 0,
-    "unique_place_ids": 44,
+    "unique_place_ids": 0,
     "tracked_places": 51,
     "new_places": 0,
     "last_new_place_at": "2026-12-23T11:23:15.862159+09:00",
-    "admission_names": {
-      "(없음)": 623,
-      "현장대기": 316,
-      "사전예약&현장대기": 134,
-      "사전예약": 31
-    },
+    "admission_names": {},
     "stale_warned_at": "2026-12-22T00:36:24.122913+09:00",
     "structure_warned_at": null
   },
