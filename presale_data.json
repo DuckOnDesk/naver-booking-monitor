@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:47:48.148337+09:00",
+  "updated_at": "2026-12-23T18:53:06.693284+09:00",
   "watched_places": [
     "1947831952",
     "2002133748",
@@ -360,7 +360,7 @@
         "2026-12-23T01:36:33.767132+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-23T18:20:36.478282+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-23T18:52:59.402055+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -424,7 +424,7 @@
         "2026-10-10T14:38:55.781014+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-23T18:20:40.025836+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-23T18:53:02.958895+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -492,7 +492,7 @@
         "2026-12-22T00:09:07.623116+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-23T18:20:37.642861+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-23T18:53:00.562708+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1031,7 +1031,7 @@
       "bookingOpenDatetime": null,
       "bookingOpenHistory": [],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-23T18:20:40.618784+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-23T18:53:03.739298+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1103,7 +1103,7 @@
         "2026-11-19T17:15:51.844150+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-23T18:20:38.435141+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-23T18:53:01.380082+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1196,7 +1196,7 @@
       "bookingOpenDatetime": null,
       "bookingOpenHistory": [],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-23T18:20:41.516021+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-23T18:53:04.518351+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1228,7 +1228,7 @@
         "2026-09-15T13:16:00.700133+09:00"
       ],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-23T18:20:42.577063+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-23T18:53:05.125539+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": false,
@@ -1258,7 +1258,7 @@
       "bookingOpenDatetime": null,
       "bookingOpenHistory": [],
       "bookingOpenAuto": "",
-      "bookingOpenAutoCheckedAt": "2026-12-23T18:20:43.380849+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-23T18:53:05.896039+09:00",
       "bookingPaused": false,
       "saleStartDate": "",
       "bookingNotified": true,
@@ -1647,7 +1647,7 @@
         "2026-12-22T12:03:08.234784+09:00"
       ],
       "bookingOpenAuto": "2026-12-26T10:00:00+09:00",
-      "bookingOpenAutoCheckedAt": "2026-12-23T18:20:39.242542+09:00",
+      "bookingOpenAutoCheckedAt": "2026-12-23T18:53:02.171129+09:00",
       "bookingPaused": false,
       "saleStartDate": null,
       "bookingNotified": false,
@@ -3568,25 +3568,20 @@
     "manual-1672804-7977719"
   ],
   "discovery_stats": {
-    "checked_at": "2026-12-23T18:47:48.144948+09:00",
+    "checked_at": "2026-12-23T18:52:59.401873+09:00",
     "areas_total": 38,
-    "areas_ok": 38,
-    "areas_failed": 0,
+    "areas_ok": 0,
+    "areas_failed": 38,
     "areas_empty": 0,
-    "candidate_items": 1133,
-    "presale_items": 159,
-    "after_district_filter": 104,
+    "candidate_items": 0,
+    "presale_items": 0,
+    "after_district_filter": 0,
     "fallback_matched": 0,
-    "unique_place_ids": 44,
+    "unique_place_ids": 0,
     "tracked_places": 51,
     "new_places": 0,
     "last_new_place_at": "2026-12-23T11:23:15.862159+09:00",
-    "admission_names": {
-      "(없음)": 657,
-      "현장대기": 317,
-      "사전예약&현장대기": 133,
-      "사전예약": 26
-    },
+    "admission_names": {},
     "stale_warned_at": "2026-12-22T00:36:24.122913+09:00",
     "structure_warned_at": null
   },
