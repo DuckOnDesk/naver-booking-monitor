@@ -4644,11 +4644,11 @@
     ],
     "19:40": [
       10,
-      10
+      9
     ]
   },
   "mxvgyopv:2026-12-30:scope": "",
-  "mxvgyopv:stock_at": "2026-12-24T14:35:40+09:00",
+  "mxvgyopv:stock_at": "2026-12-24T17:26:47+09:00",
   "mxvgyopv:2026-12-31:stock": {
     "11:00": [
       20,
@@ -5131,5 +5131,9 @@
   "mxogj1s9:url_closed": 1,
   "mxogj1s9:2026-12-30:closed": {
     "15:30": 1
+  },
+  "mxvgyopv:url_closed": 1,
+  "mxvgyopv:2026-12-30:closed": {
+    "19:40": 1
   }
 }
