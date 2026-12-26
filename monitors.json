@@ -41,7 +41,9 @@
       "name": "듀오마트 지하실",
       "url": "https://m.booking.naver.com/booking/12/bizes/1801165/items/8315615",
       "enabled": true,
-      "target_dates": [],
+      "target_dates": [
+        "2026-12-31 16:00-17:00"
+      ],
       "auto_book": {
         "enabled": true,
         "dates": [
