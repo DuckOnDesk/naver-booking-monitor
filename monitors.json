@@ -78,7 +78,9 @@
       "name": "텔레토비",
       "url": "https://booking.naver.com/booking/12/bizes/1804995/items/8332119?from=myp",
       "enabled": true,
-      "target_dates": []
+      "target_dates": [
+        "2026-12-27 10:00-11:00"
+      ]
     }
   ],
   "account_names": {
