@@ -3187,13 +3187,8 @@
     "18:00": 100
   },
   "mx8rswjk:url_closed": 1,
-  "mxfxkegx:stock_at": "2026-12-27T19:00:02+09:00",
-  "mxfxkegx:2026-12-27:stock": {
-    "19:30": [
-      5,
-      4
-    ]
-  },
+  "mxfxkegx:stock_at": "2026-12-27T19:30:03+09:00",
+  "mxfxkegx:2026-12-27:stock": {},
   "mxfxkegx:2026-12-27:scope": "",
   "mxh4zuxv:stock_at": "2026-12-25T17:59:33+09:00",
   "mxh4zuxv:2026-12-27:stock": {
@@ -4533,8 +4528,5 @@
   "mxogilx3:2026-12-26:closed": {
     "21:00": 2
   },
-  "mxfxkegx:url_closed": 1,
-  "mxfxkegx:2026-12-27:closed": {
-    "19:30": 1
-  }
+  "mxfxkegx:url_closed": 1
 }
