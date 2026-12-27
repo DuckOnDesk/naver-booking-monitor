@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:35:45.921785+09:00",
+  "updated_at": "2026-12-28T06:35:56.385363+09:00",
   "watched_places": [
     "1947831952",
     "2002133748",
@@ -57,7 +57,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-28T06:35:45.918157+09:00",
+      "lastSeenAt": "2026-12-28T06:35:56.381981+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -3310,7 +3310,7 @@
     "manual-1672804-7977719"
   ],
   "discovery_stats": {
-    "checked_at": "2026-12-28T06:35:45.918275+09:00",
+    "checked_at": "2026-12-28T06:35:56.382086+09:00",
     "areas_total": 38,
     "areas_ok": 1,
     "areas_failed": 37,
