@@ -53,6 +53,8 @@ errors[](BookingAPITooManyRequests)로도 오므로 둘 다 본다 (looks_rate_l
           CALENDAR_CROSSCHECK (알림 직전 캘린더 교차확인, 기본 끔 — 엔드포인트가
                                HTML을 돌려주게 바뀌어 걸러 내는 게 없다)
 
+기간이 지난 팝업은 monitors.json에서 자동으로 지운다 (ended_period / delete_ended_monitors 참고).
+
 monitors.json 항목 선택 필드:
   booking_open_datetime  예약 오픈 일시 (ISO 형식, 예: "2026-06-01T20:00:00+09:00")
                          설정 시 해당 시각 이후 + 자리 있을 때만 알림 발송
@@ -64,6 +66,7 @@ monitors.json 항목 선택 필드:
                          (check_all의 항목별 ntfy_topic 참고)
 """
 
+import base64
 import builtins
 import json
 import os
@@ -1287,7 +1290,14 @@ def _merge_probed_period(old: dict, new: dict) -> dict:
     available_start가 하루 지날 때마다 오늘 날짜로 계속 밀려나며 "운영 기간 변경"으로
     오탐된다. 기존 시작일이 이미 지났다면(오늘 >= 기존 시작일) 재탐색으로는 그 값을 다시
     확인할 방법이 없으므로 새로 관측된 값을 버리고 기존 값을 그대로 유지한다.
+
+    마지막으로 확인된 종료일은 last_end에 남긴다. 팝업이 끝나면 available_end가 None이
+    되는데, 매진 등으로 기간 도중에 잠깐 None이 되기도 해서 그것만으로는 종료를 알 수 없다
+    (ended_period 참고).
     """
+    last_end = new.get("available_end") or old.get("available_end") or old.get("last_end")
+    if last_end:
+        new = {**new, "last_end": last_end}
     old_start = old.get("available_start")
     if not old_start:
         return _merge_restriction(old, new)
@@ -3987,6 +3997,71 @@ def prune_dead_dates(pruned: list) -> None:
     commit_files(["monitors.json"], "chore: 재고 없는 추적 날짜 정리", "monitors.json")
 
 
+def ended_period(item: dict, cache: dict, today_str: str) -> str | None:
+    """기간이 지난 팝업이면 그 종료일, 아니면(또는 확실하지 않으면) None.
+
+    마지막으로 확인된 종료일이 지났고, 그 뒤에 성공한 재조회에서도 예약 날짜가 하나도
+    없을 때만 끝난 것으로 본다. 조회가 실패하면 캐시가 그대로라 끝난 것으로 치지 않는다.
+    앞으로의 감시 날짜나 자동예약이 걸려 있으면 사용자가 기다리는 중이므로 남긴다.
+    """
+    parsed = parse_naver_url(item.get("url", ""))
+    if not parsed:
+        return None
+    entry = cache.get(f"{parsed['service_id']}_{parsed['biz_id']}_{parsed['item_id']}") or {}
+    last_end = _date_only(entry.get("last_end"))
+    if entry.get("available_end") or not last_end or last_end >= today_str:
+        return None
+    if (_date_only(entry.get("checked_at")) or "") <= last_end:
+        return None
+    ab = _auto_book_cfg(item) or {}
+    waiting = [*item.get("target_dates", []), *ab.get("dates", []), ab.get("start_at") or ""]
+    if any(str(d).strip()[:10] >= today_str for d in waiting):
+        return None
+    return last_end
+
+
+def delete_ended_monitors(monitors: list) -> list:
+    """기간이 지난 팝업을 monitors.json에서 지우고, 남은 항목 목록을 돌려준다.
+
+    웹앱도 같은 파일을 수시로 저장하므로 로컬 파일을 고쳐 푸시하지 않고, 웹앱처럼
+    contents API로 최신본을 읽어 sha와 함께 쓴다. 그 사이 누가 저장했으면 GitHub이
+    거절하고(409), 다음 회차에 다시 시도한다 — 남의 변경을 덮어쓰지 않는다.
+    """
+    today_str = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+    cache = load_schedule_cache()
+    if not any(ended_period(m, cache, today_str) for m in monitors):
+        return monitors
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    if not token:
+        return monitors     # 로컬 실행: 저장소를 건드리지 않는다
+    repo = os.environ.get("GITHUB_REPOSITORY", "DuckOnDesk/naver-booking-monitor")
+    api = f"https://api.github.com/repos/{repo}/contents/monitors.json"
+    headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
+    try:
+        resp = requests.get(f"{api}?ref=main", timeout=10, headers=headers)
+        resp.raise_for_status()
+        cur = resp.json()
+        cfg = json.loads(base64.b64decode(cur["content"]).decode("utf-8"))
+        # 방금 사용자가 고쳤을 수 있으니 최신본으로 다시 판정한다
+        ended = [(m, end) for m in cfg["monitors"] if (end := ended_period(m, cache, today_str))]
+        if ended:
+            gone = [m for m, _ in ended]
+            cfg["monitors"] = [m for m in cfg["monitors"] if m not in gone]
+            label = ", ".join(f"{m.get('name', '?')} (~{end})" for m, end in ended)
+            content = json.dumps(cfg, ensure_ascii=False, indent=2)
+            requests.put(api, timeout=10, headers=headers, json={
+                "message": f"기간 종료 자동 삭제: {label}",
+                "content": base64.b64encode(content.encode("utf-8")).decode("ascii"),
+                "sha": cur["sha"], "branch": "main",
+            }).raise_for_status()
+            print(f"🗑 기간이 지난 팝업 자동 삭제: {label}", flush=True)
+        return [m for m in monitors if not ended_period(m, cache, today_str)
+                or any(m.get("id") == k.get("id") for k in cfg["monitors"])]
+    except Exception as exc:
+        print(f"[경고] 기간 지난 팝업 자동 삭제 실패 (다음 회차에 재시도): {_exc_label(exc)}", flush=True)
+        return monitors
+
+
 def print_startup_info(active: list) -> None:
     """시작 시 각 모니터 항목의 예약 오픈 시각을 조회해 출력."""
     print("=== 예약 오픈 정보 조회 중... ===", flush=True)
@@ -4519,6 +4594,7 @@ def main():
             ntfy_topic = os.environ.get("NTFY_TOPIC") or cfg.get("ntfy_topic", "")
         except Exception as exc:
             print(f"[경고] monitors.json 읽기 실패, 이전 설정 유지: {exc}", flush=True)
+        monitors = delete_ended_monitors(monitors)
 
         # 실행 도중 항목이 전부 꺼지면 남은 시간을 빈 채로 돌지 않고 끝낸다.
         # 다음 런은 워크플로의 감시 항목 확인 스텝에서 바로 멈추고(체인 중단),
