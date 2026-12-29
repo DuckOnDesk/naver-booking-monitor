@@ -3950,13 +3950,12 @@
     "21:00": 2
   },
   "mxfxkegx:url_closed": 1,
-  "mxh4zuxv:url_closed": 1,
-  "mxh4zuxv:2026-12-30:closed": {
+  "mxh4zuxv:2026-12-30": {
     "17:00": 1,
     "18:00": 2,
     "19:00": 1
   },
-  "mxh4zuxv:2026-12-31:closed": {
+  "mxh4zuxv:2026-12-31": {
     "17:00": 2,
     "19:00": 2
   }
