@@ -6,11 +6,12 @@
     "available_end": "2027-01-03",
     "hour_from": "11:00",
     "hour_to": "18:30",
-    "checked_at": "2026-12-30T06:41:37.633850+09:00",
+    "checked_at": "2026-12-30T12:13:13.087026+09:00",
     "booking_available_code": "RI01",
     "booking_available_value": 0,
     "restriction_ok": true,
-    "max_person_booking_count": 1
+    "max_person_booking_count": 1,
+    "last_end": "2027-01-03"
   },
   "12_1796328_8302563": {
     "sale_start_date": null,
@@ -19,24 +20,26 @@
     "available_end": "2026-12-31",
     "hour_from": "16:00",
     "hour_to": "21:00",
-    "checked_at": "2026-12-30T06:41:45.841071+09:00",
+    "checked_at": "2026-12-30T12:13:21.167281+09:00",
     "booking_available_code": "RI03",
     "booking_available_value": 2,
     "restriction_ok": true,
-    "max_person_booking_count": 4
+    "max_person_booking_count": 4,
+    "last_end": "2026-12-31"
   },
   "12_1801165_8315615": {
     "sale_start_date": null,
     "sale_end_date": null,
     "available_start": "2026-12-21",
     "available_end": "2026-12-30",
-    "hour_from": "10:30",
+    "hour_from": "12:30",
     "hour_to": "20:30",
-    "checked_at": "2026-12-30T06:41:53.672567+09:00",
+    "checked_at": "2026-12-30T12:13:30.477736+09:00",
     "booking_available_code": "RI03",
     "booking_available_value": 0,
     "restriction_ok": true,
-    "max_person_booking_count": 1
+    "max_person_booking_count": 1,
+    "last_end": "2026-12-30"
   },
   "12_1801571_8317060": {
     "sale_start_date": null,
@@ -45,10 +48,11 @@
     "available_end": "2027-01-03",
     "hour_from": "11:00",
     "hour_to": "19:40",
-    "checked_at": "2026-12-30T06:42:00.938064+09:00",
+    "checked_at": "2026-12-30T12:13:38.611585+09:00",
     "booking_available_code": "RI02",
     "booking_available_value": 1,
-    "restriction_ok": false,
-    "max_person_booking_count": 4
+    "restriction_ok": true,
+    "max_person_booking_count": 4,
+    "last_end": "2027-01-03"
   }
 }
