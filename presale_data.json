@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:41:23.213121+09:00",
+  "updated_at": "2026-12-30T13:41:52.745463+09:00",
   "watched_places": [
     "1947831952",
     "2002133748",
@@ -60,7 +60,7 @@
       "bookingUrlCheckedAt": "2026-10-10T14:38:55.781014+09:00",
       "bookingItemCheckedAt": "2026-10-10T14:38:55.781014+09:00",
       "discoveredAt": "2026-10-09T10:19:23.002654+09:00",
-      "lastSeenAt": "2026-12-30T13:39:28.582038+09:00",
+      "lastSeenAt": "2026-12-30T13:41:52.742007+09:00",
       "lastBookingNotifiedAt": "2026-10-10T14:38:59.974453+09:00",
       "bookingIsOpened": true,
       "bookingLinkNotified": false
@@ -90,7 +90,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-30T13:39:28.582038+09:00",
+      "lastSeenAt": "2026-12-30T13:41:52.742007+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -120,7 +120,7 @@
       "bookingUrlCheckedAt": null,
       "bookingItemCheckedAt": null,
       "discoveredAt": null,
-      "lastSeenAt": "2026-12-30T13:39:28.582038+09:00",
+      "lastSeenAt": "2026-12-30T13:41:52.742007+09:00",
       "lastBookingNotifiedAt": null,
       "bookingIsOpened": false,
       "bookingLinkNotified": false
@@ -3425,20 +3425,24 @@
     "manual-1672804-7977719"
   ],
   "discovery_stats": {
-    "checked_at": "2026-12-30T13:41:23.210330+09:00",
+    "checked_at": "2026-12-30T13:41:52.742132+09:00",
     "areas_total": 38,
-    "areas_ok": 0,
-    "areas_failed": 38,
+    "areas_ok": 1,
+    "areas_failed": 37,
     "areas_empty": 0,
-    "candidate_items": 0,
-    "presale_items": 0,
-    "after_district_filter": 0,
+    "candidate_items": 27,
+    "presale_items": 5,
+    "after_district_filter": 3,
     "fallback_matched": 0,
-    "unique_place_ids": 0,
+    "unique_place_ids": 3,
     "tracked_places": 50,
     "new_places": 0,
     "last_new_place_at": "2026-12-30T00:31:37.885895+09:00",
-    "admission_names": {},
+    "admission_names": {
+      "현장대기": 11,
+      "(없음)": 11,
+      "사전예약&현장대기": 5
+    },
     "stale_warned_at": "2026-12-27T11:34:49.301955+09:00",
     "structure_warned_at": null
   },
