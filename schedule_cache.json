@@ -6,7 +6,7 @@
     "available_end": "2027-01-03",
     "hour_from": "11:00",
     "hour_to": "18:30",
-    "checked_at": "2027-01-01T19:24:02.981455+09:00",
+    "checked_at": "2027-01-02T00:55:53.895878+09:00",
     "booking_available_code": "RI01",
     "booking_available_value": 0,
     "restriction_ok": true,
@@ -20,10 +20,10 @@
     "available_end": "2027-01-03",
     "hour_from": "11:00",
     "hour_to": "19:40",
-    "checked_at": "2027-01-01T19:24:10.114752+09:00",
+    "checked_at": "2027-01-02T00:56:01.345750+09:00",
     "booking_available_code": "RI02",
     "booking_available_value": 1,
-    "restriction_ok": true,
+    "restriction_ok": false,
     "max_person_booking_count": 4,
     "last_end": "2027-01-03"
   }
