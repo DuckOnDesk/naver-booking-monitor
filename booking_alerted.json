@@ -3217,7 +3217,7 @@
   "mx433m71:2026-12-19": {
     "종일": 35
   },
-  "mxvgyopv:stock_at": "2027-01-01T20:13:26+09:00",
+  "mxvgyopv:stock_at": "2027-01-01T21:30:26+09:00",
   "mxvgyopv:2027-01-01:stock": {},
   "mxvgyopv:2027-01-01:scope": "",
   "mxvgyopv:2027-01-02:stock": {
@@ -3323,7 +3323,7 @@
     ],
     "19:20": [
       20,
-      20
+      18
     ],
     "19:40": [
       10,
@@ -3493,5 +3493,9 @@
   "mxogilx3:2026-12-26:closed": {
     "21:00": 2
   },
-  "mxfxkegx:url_closed": 1
+  "mxfxkegx:url_closed": 1,
+  "mxvgyopv:url_closed": 1,
+  "mxvgyopv:2027-01-02:closed": {
+    "19:20": 2
+  }
 }
